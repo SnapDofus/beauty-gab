@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<!-- Mirrored from gfxpartner.com/Landder/04_Beauty/index.html by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 05 Apr 2026 13:25:30 GMT -->
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>Beauty Gab</title>
+
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png">
+  <link rel="manifest" href="assets/favicon/site.webmanifest">
+
+  <!--stylesheet-->
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css"
+    integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.13.0/css/all.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/swiper@12.1.3/swiper-bundle.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    /* Premium Preloader Styles */
+    .preloader {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100vw; height: 100vh;
+      background-color: #fcf9f2; /* Soft luxury cream */
+      z-index: 99999;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      transition: opacity 1s cubic-bezier(0.7, 0, 0.3, 1), visibility 1s, transform 1s ease-in-out !important;
+      transform: translateY(0) !important;
+    }
+    body.loaded .preloader {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transform: translateY(-20px) !important;
+    }
+    .custom-loader-text {
+      font-family: 'Josefin Sans', sans-serif;
+      font-size: clamp(2.5rem, 5vw, 6rem);
+      font-weight: 300;
+      color: #d2b577; /* Luxury gold */
+      letter-spacing: 1rem;
+      text-transform: uppercase;
+      position: relative;
+      display: flex;
+      gap: 0.5rem;
+    }
+    .custom-loader-text span {
+      display: inline-block;
+      animation: premiumLetterFade 2s infinite ease-in-out;
+      opacity: 0.3;
+      transform: translateY(10px);
+    }
+    
+    .custom-loader-text span:nth-child(1) { animation-delay: 0.1s; }
+    .custom-loader-text span:nth-child(2) { animation-delay: 0.2s; }
+    .custom-loader-text span:nth-child(3) { animation-delay: 0.3s; }
+    .custom-loader-text span:nth-child(4) { animation-delay: 0.4s; }
+    .custom-loader-text span:nth-child(5) { animation-delay: 0.5s; }
+    .custom-loader-text span:nth-child(6) { animation-delay: 0.6s; }
+    .custom-loader-text span.space { width: 1.5rem; animation: none; }
+    .custom-loader-text span:nth-child(8) { animation-delay: 0.7s; }
+    .custom-loader-text span:nth-child(9) { animation-delay: 0.8s; }
+    .custom-loader-text span:nth-child(10) { animation-delay: 0.9s; }
+
+    @keyframes premiumLetterFade {
+      0% { opacity: 0.2; transform: translateY(10px); filter: blur(2px); }
+      50% { opacity: 1; transform: translateY(0); filter: blur(0px); text-shadow: 0 0 20px rgba(210, 181, 119, 0.4); }
+      100% { opacity: 0.2; transform: translateY(-10px); filter: blur(2px); }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!--preloader start-->
+  <div class="preloader">
+    <div class="custom-loader-text">
+      <span>B</span><span>E</span><span>A</span><span>U</span><span>T</span><span>Y</span>
+      <span class="space">&nbsp;</span>
+      <span>G</span><span>A</span><span>B</span>
+    </div>
+  </div>
+  <!--preloader end-->
+
+  <!--header section start-->
+  <header class="header">
+    <div class="container">
+      <div class="header__wrapper">
+        <div class="header__logo">
+          <a href="index.html" style="font-size: 2.8rem; font-weight: 700 !important; color: #d2b577;">
+            Beauty Gab
+          </a>
+        </div>
+        <div class="header__nav">
+          <ul class="header__nav-primary">
+            <li><a href="#"><i class="fab fa-facebook-square"></i></a></li>
+            <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+            <li><a href="#"><i class="fab fa-linkedin"></i></a></li>
+            <li><a href="#"><i class="fab fa-pinterest-square"></i></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </header>
+  <!--header section end-->
+
+  <!--hero start-->
+  <section class="hero">
+    <div class="container">
+      <div class="hero__img">
+        <div class="hero__img__wrapper height-fix">
+          <img class="cone" src="assets/images/cone.png" alt="image">
+          <img class="bottle" src="assets/images/screen-2.png" alt="image">
+          <img class="bottle-1" src="assets/images/screen.png" alt="image">
+          <img class="leaf" src="assets/images/leaf.png" alt="image">
+        </div>
+      </div>
+      <div class="hero__info text-center">
+        <h1 class="h1-heading dark-1">Bienvenue sur Beauty Gab</h1>
+        <p class="paragraph big light-1">La beauté inspirée du luxe. Moderne, féminin et épuré.</p>
+        <a href="#products" class="button">Voir nos produits</a>
+      </div>
+    </div>
+  </section>
+  <!--hero end-->
+
+  <!--products start-->
+  <section class="products" id="products" style="padding: 10rem 0; background-color: #fff9ec;">
+    <div class="container">
+      <div class="text-center" style="margin-bottom: 5rem;">
+        <h2 class="h2-heading" style="color: #d2b577;">Nos Produits</h2>
+        <div id="category-filters" style="margin-top: 2rem;">
+          <button class="filter-btn active" data-filter="all">Tous</button>
+          <button class="filter-btn" data-filter="soins">Soins</button>
+          <button class="filter-btn" data-filter="maquillage">Maquillage</button>
+        </div>
+      </div>
+      <div class="row justify-content-center" id="product-list">
+        <!-- Products will be generated here by JavaScript -->
+      </div>
+    </div>
+  </section>
+  <!--products end-->
+
+  <!--inside start-->
+  <section class="inside">
+    <div class="inside__wrapper">
+      <div class="inside__bg" style="z-index: 10; padding-top: 5rem;">
+        <img src="assets/images/medium-shot-woman-holding-face-roller.jpg" alt="Soin de la peau" style="max-height: 450px; border-radius: 20px; box-shadow: 15px 15px 40px rgba(0,0,0,0.15); margin-left: 5vw; border: 8px solid #fff9ec;">
+      </div>
+      <div class="container">
+        <div class="inside__info text-center">
+          <h2 class="h2-heading">Ingrédients de Qualité</h2>
+          <p class="paragraph big white">Nous concevons nos produits à partir d'ingrédients de la plus haute qualité pour un résultat exceptionnel et naturel.</p>
+        </div>
+        <div class="inside__boxes">
+          <div class="inside__boxes--wrapper">
+            <a href="#">
+              <div class="inside__boxes-single inside__boxes-single--1">
+                <div class="first-side">
+                  <div class="first-side-img"><img src="assets/images/inside-icon-1.svg" alt="image"></div>
+                  <hr>
+                  <h3 class="h3-heading white">Excellence</h3>
+                </div>
+                <div class="second-side">
+                  <p class="paragraph white">Notre formulation exclusive garantit une tenue parfaite et une intégration idéale à votre routine de beauté.</p>
+                </div>
+              </div>
+            </a>
+          </div>
+          <div class="inside__boxes--wrapper">
+            <a href="#">
+              <div class="inside__boxes-single inside__boxes-single--2">
+                <div class="first-side">
+                  <div class="first-side-img"><img src="assets/images/inside-icon-2.svg" alt="image"></div>
+                  <hr>
+                  <h3 class="h3-heading white">Naturel</h3>
+                </div>
+                <div class="second-side">
+                  <p class="paragraph white">Une approche respectueuse de l'environnement avec des ingrédients naturels pour préserver l'éclat de votre peau.</p>
+                </div>
+              </div>
+            </a>
+          </div>
+          <div class="inside__boxes--wrapper">
+            <a href="#">
+              <div class="inside__boxes-single inside__boxes-single--3">
+                <div class="first-side">
+                  <div class="first-side-img"><img src="assets/images/inside-icon-3.svg" alt="image"></div>
+                  <hr>
+                  <h3 class="h3-heading white">Innovation</h3>
+                </div>
+                <div class="second-side">
+                  <p class="paragraph white">Des années de recherche nous ont permis de développer des produits toujours plus performants et réconfortants.</p>
+                </div>
+              </div>
+            </a>
+          </div>
+          <div class="inside__boxes--wrapper">
+            <a href="#">
+              <div class="inside__boxes-single inside__boxes-single--4">
+                <div class="first-side">
+                  <div class="first-side-img"><img src="assets/images/inside-icon-4.svg" alt="image"></div>
+                  <hr>
+                  <h3 class="h3-heading white">Soin Éprouvé</h3>
+                </div>
+                <div class="second-side">
+                  <p class="paragraph white">Testés dermatologiquement, nos produits offrent une sécurité optimale et prennent soin des peaux les plus sensibles.</p>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!--inside end-->
+
+  <!--promise start-->
+  <section class="promise">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-6">
+          <div class="promise__info">
+            <h2 class="h2-heading">Promesse de Qualité</h2>
+            <ul>
+              <li>Sans Parabènes</li>
+              <li>Sans Parfums Synthétiques</li>
+              <li>Sans Sulfates</li>
+              <li>Sans Colorants Artificiels</li>
+              <li>Sans Phtalates</li>
+              <li>Non Testé sur les Animaux</li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="promise__img">
+            <div class="promise__img--img"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!--promise end-->
+
+  <!--cta start-->
+  <section class="cta">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-5">
+          <div class="cta__img height-fix">
+            <img class="cone" src="assets/images/cone1.png" alt="image">
+            <img class="phone" src="assets/images/side-view-woman-holding-telephone.jpg" alt="image">
+            <img class="bottle" src="assets/images/bottle.png" alt="image">
+            <img class="leaf" src="assets/images/leaf1.png" alt="image">
+          </div>
+        </div>
+        <div class="col-lg-7">
+          <div class="cta__info">
+            <h2 class="h2-heading">Intégrez Beauty Gab à
+              votre routine beauté.</h2>
+            <p class="paragraph big">Rejoignez-nous sur WhatsApp pour commander.</p>
+            <div class="cta__info--buttons">
+              <a href="#" class="cta__info--buttons-single">
+                <i class="fab fa-instagram"></i>
+                <div>
+                  <h6>Suivez-nous sur</h6>
+                  <h5>Instagram</h5>
+                </div>
+              </a>
+              <a href="#" class="cta__info--buttons-single">
+                <i class="fab fa-facebook-f"></i>
+                <div>
+                  <h6>Suivez-nous sur</h6>
+                  <h5>Facebook</h5>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!--cta end-->
+
+  <!--footer start-->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__wrapper">
+        <div class="footer__wrapper-single">
+          <ul>
+            <li>Produits</li>
+            <li><a href="#">Soins visage</a></li>
+            <li><a href="#">Soins corps</a></li>
+            <li><a href="#">Maquillage</a></li>
+            <li><a href="#">Nouveautés</a></li>
+          </ul>
+        </div>
+        <div class="footer__wrapper-single">
+          <ul>
+            <li>Offres</li>
+            <li><a href="#">Abonnements</a></li>
+            <li><a href="#">Cartes Cadeaux</a></li>
+            <li><a href="#">Boutiques</a></li>
+            <li><a href="#">Beauty Club</a></li>
+            <li><a href="#">Événements</a></li>
+          </ul>
+        </div>
+        <div class="footer__wrapper-single">
+          <ul>
+            <li>À Propos</li>
+            <li><a href="#">Notre Histoire</a></li>
+            <li><a href="#">Conseils Beauté</a></li>
+            <li><a href="#">Avis Clients</a></li>
+            <li><a href="#">Journal</a></li>
+            <li><a href="#">Carrières</a></li>
+          </ul>
+        </div>
+        <div class="footer__wrapper-single">
+          <ul>
+            <li>Aide</li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Conditions générales</a></li>
+            <li><a href="#">Confidentialité</a></li>
+            <li><a href="#">Nous contacter</a></li>
+          </ul>
+        </div>
+        <div class="footer__wrapper-single">
+          <ul>
+            <li>Réseaux</li>
+            <li><a href="#"><i class="fab fa-instagram"></i><span>Instagram</span></a></li>
+            <li><a href="#"><i class="fab fa-facebook-f"></i><span>Facebook</span></a></li>
+            <li><a href="#"><i class="fab fa-twitter"></i><span>Twitter</span></a></li>
+            <li><a href="#"><i class="fab fa-pinterest"></i><span>Pinterest</span></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__copy">
+        <h6>&copy; 2026 Beauty Gab. Tous droits réservés.</h6>
+      </div>
+    </div>
+  </footer>
+  <!--footer error-->
+
+  <script src="https://code.jquery.com/jquery-3.4.1.min.js"
+    integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo=" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"
+    integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo"
+    crossorigin="anonymous"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js"
+    integrity="sha384-wfSDF2E50Y2D1uUdj0O3uMBJnjuUD4Ih7YwaYd1iqfktj0Uod8GCExl3Og8ifwB6"
+    crossorigin="anonymous"></script>
+  <script>
+    $(window).on('load', function () {
+      $("body").addClass("loaded");
+    });
+  </script>
+  <script src="https://unpkg.com/swiper@12.1.3/swiper-bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/split-type"></script>
+  <script src="assets/js/script.js"></script>
+</body>
+
+
+<!-- Mirrored from gfxpartner.com/Landder/04_Beauty/index.html by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 05 Apr 2026 13:25:52 GMT -->
+</html>
